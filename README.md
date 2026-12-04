@@ -1,91 +1,83 @@
-# Abdul Basit — portfolio
+# Abdul Basit · AI engineering portfolio
 
-A buildless, responsive portfolio for GitHub Pages. No install, API keys, backend, or build step is required.
+**A bilingual portfolio of applied research, AI systems, and interactive experiments.**
 
-Run locally from the repository root:
+> **Problem.** A list of project names leaves readers guessing what was built, what was tested, and where to find the evidence.
+>
+> **Approach.** Give each selected project a short case study that explains its question, implementation, outcome, and limits. Let visitors explore two research stories and change the inputs to a small classifier in their browser.
+
+[Open the portfolio](https://abdul-basit-ai.github.io/) · [Selected work](https://abdul-basit-ai.github.io/#work) · [Run locally](#run-locally) · [Editing guide](#editing)
+
+<p align="center">
+  <img src="images/curiosity-landscape.webp" width="720" alt="Original illustrated landscape from the portfolio's Curiosity Corner">
+  <br>
+  <sub>Original illustration from the Curiosity Corner, where visitors can teach a nearest-neighbour classifier.</sub>
+</p>
+
+## Explore the site
+
+| Start here | What you can inspect |
+| --- | --- |
+| [Selected work](https://abdul-basit-ai.github.io/#work) | Six bilingual case studies with project-specific workflow previews, source links, and a short account of each project's validation. |
+| [Orange research story](https://abdul-basit-ai.github.io/#orange-story) | Step through a simulated radio-site cascade and see how a graph model can detect abnormal traffic patterns. The displayed loads illustrate the mechanism. |
+| [Plant monitoring and robotics](https://abdul-basit-ai.github.io/#robot-story) | Follow the leaf-classification work from preprocessing through CNN design and Raspberry Pi integration. The story includes a photograph of the cable-driven robot prototype. |
+| [The Curiosity Corner](https://abdul-basit-ai.github.io/#playground) | Add Mint or Plum examples, change how many neighbours vote, and see the decision map change. The classifier runs locally in the browser. |
+| [Research archive](https://abdul-basit-ai.github.io/#lab) | Browse the smaller implementations and research exercises behind the featured projects. |
+
+## Selected work
+
+| Project | Question the case study answers |
+| --- | --- |
+| [VoltForge](https://github.com/abdul-basit-ai/Pyspice-Openfoam-agent) | How can an agent coordinate reproducible electrical, control, and thermal simulations for a power converter? |
+| [Playora](https://github.com/abdul-basit-ai/CODEX-Hackathon-2026) | How can a voice companion work with game state and legal moves? |
+| [Financial Agentic System](https://github.com/abdul-basit-ai/Financial_Agentic_System) | How can retrieval and auditable arithmetic answer a question from financial evidence? |
+| [Multimodal Fusion for Remote Sensing](https://github.com/abdul-basit-ai/Multimodal-fusion-remote-sensing) | How much does a vision-language model rely on the image when answering a question about satellite imagery? |
+| [FeedIntel](https://github.com/abdul-basit-ai/Hackathon-FEED-AI) | How can an analysis keep calculated metrics, model interpretation, and the available video sample traceable? |
+| [SpatialForge](https://github.com/abdul-basit-ai/spatialforge-ai) | How can a browser-based assembly guide check a part's position, rotation, and prerequisites? |
+
+## Run locally
+
+Serve the repository root with Python and open [the local site](http://127.0.0.1:8080/).
 
 ```sh
 python -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open http://127.0.0.1:8080. The site can also be opened directly from index.html; clipboard support depends on browser security settings.
+The site uses static HTML, CSS, and browser JavaScript. GitHub Pages serves the files directly with [`.nojekyll`](.nojekyll). The canonical site URL is declared in [`index.html`](index.html). If you connect a domain you own, update the canonical and Open Graph URLs after following the [GitHub Pages custom-domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
 ## Editing
 
-- `index.html`: page structure and English/French page copy.
-- `css/style.css`: layout, visual system, and responsive styles.
-- `css/first-impression.css`: illustrated opening, project previews, Pip, and journey styling.
-- `css/network-story.css` and `js/network-story.js`: the interactive Orange research story.
-- `css/plant-story.css` and `js/plant-story.js`: the plant-monitoring journey from data through Raspberry Pi deployment and CDPR integration.
-- `css/project-workflows.css` and `js/project-workflows.js`: exclusive hover/focus workflow previews in Selected Work.
-- `js/bird-flight.js`: one brief arrival flight; Pip then stays on the hero illustration.
-- `js/projects.js`: six selected case studies and the research archive. Paired strings contain English first, French second.
-- `js/script.js`: filters, accessible native project dialogs, navigation, language persistence, copy email, and Pip’s optional interactions.
-- `css/learning-playground.css` and `js/learning-playground.js`: the interactive nearest-neighbour classifier in The Curiosity Corner.
-- `images/curiosity-landscape.webp`: original generated illustration, compressed to 137,520 bytes.
-- `images/projects/plant-cdpr-hardware.jpg`: the actual prototype photograph extracted from Figure 2.5 of the supplied defense report.
-- `Abdul_Basit_CV-en.pdf` and `Abdul_Basit_CV-fr.pdf`: language-specific downloads.
-
-The existing `.nojekyll` keeps this compatible with direct GitHub Pages publishing. This redesign does not change hosting configuration or automatically publish changes.
+| Change | Files |
+| --- | --- |
+| Page order, static English and French copy, article cards, and the footer date | [`index.html`](index.html). Keep the footer's visible date and `datetime` aligned. |
+| Project case studies and archive | [`js/projects.js`](js/projects.js). Paired strings list English first, French second. |
+| Project filters, dialogs, language persistence, navigation, and Pip | [`js/script.js`](js/script.js), [`js/bird-flight.js`](js/bird-flight.js) |
+| Project workflow previews | [`js/project-workflows.js`](js/project-workflows.js), [`css/project-workflows.css`](css/project-workflows.css) |
+| Visual styles and opening illustration | [`css/style.css`](css/style.css), [`css/first-impression.css`](css/first-impression.css) |
+| Interactive research stories | [`js/network-story.js`](js/network-story.js), [`css/network-story.css`](css/network-story.css), [`js/plant-story.js`](js/plant-story.js), [`css/plant-story.css`](css/plant-story.css) |
+| The Curiosity Corner | [`js/learning-playground.js`](js/learning-playground.js), [`css/learning-playground.css`](css/learning-playground.css) |
+| CV downloads | [English PDF](Abdul_Basit_CV-en.pdf) · [French PDF](Abdul_Basit_CV-fr.pdf) |
 
 ## Content provenance
 
-Project descriptions were curated from these public READMEs in November 2026:
+Case-study copy was curated from the six linked public project repositories in November 2026. Education, experience, and hackathon participation draw on the supplied CVs and project material. Article titles and summaries draw on the public [Medium feed](https://medium.com/feed/@basitmal36). Project illustrations depict workflows schematically. For current setup and feature status, use the linked project repositories.
 
-- [VoltForge / PySpice–OpenFOAM Agent](https://github.com/abdul-basit-ai/Pyspice-Openfoam-agent)
-- [Playora](https://github.com/abdul-basit-ai/CODEX-Hackathon-2026)
-- [SpatialForge](https://github.com/abdul-basit-ai/spatialforge-ai)
-- [Financial Agentic System](https://github.com/abdul-basit-ai/Financial_Agentic_System)
-- [Multimodal Fusion for Remote Sensing](https://github.com/abdul-basit-ai/Multimodal-fusion-remote-sensing)
-- [FeedIntel](https://github.com/abdul-basit-ai/Hackathon-FEED-AI)
+### Orange research story
 
-Hackathon participation and the OpenAI DevDay top-four finalist placement come from the supplied English CV. No new placements or awards were inferred. Case studies preserve meaningful validation limits from the READMEs. The project artwork is an original schematic illustration, not a screenshot or live benchmark. Private repository contents are not included.
+The story draws on sections 3.4.3, 3.6, and 4.1 of the [internship report](https://drive.google.com/file/d/1e9IQRd-5p9qpItNWWbcWwtw6fYggAEKN/view). The reported **0.963 AUROC** is for the five-day temporal model on the synthetic anomaly test set. The diagram's five-site loads are illustrative. Its final capacity-aware routing step is an exploratory extension. It redistributes 64 reconnecting users in proportion to spare capacity and leaves the original 16 disconnections in place.
 
-The opening section introduces Abdul personally, states his search for a first full-time AI/ML role, and offers three project previews. Selected Work is followed immediately by the Edge AI/CDPR story, then the journey. Education and experience use the supplied CVs, with the IBISC lab affiliation supplied directly by Abdul. Dates and article titles in the writing section come from the public [Medium RSS feed](https://medium.com/feed/@basitmal36). Article titles remain in their original English; navigation, dates, and interface copy support English and French. The Curiosity Corner follows writing; hackathons remain in the lab. The header links to [Abdul on X](https://x.com/basit_view) immediately after Writing. A small bilingual footer date records the latest site update; update its text and `datetime` when publishing changes.
+### Plant monitoring and robotics story
 
-The illustrated setting is original, inspired by the personal atmosphere of the supplied portfolio reference. Pip is an inline SVG bird. Eye movement responds only to pointer events inside the illustration; hopping is brief and input-triggered. Pip flies in once on load, lands on the illustration, and opens its options without moving keyboard focus. It stays in that position as the page scrolls. The arrival uses one temporary SVG overlay and the Web Animations API; wing animation stops when the overlay is removed. Reduced motion skips the flight. Sound requires an explicit “Hear a chirp” action and is synthesized locally. Pip can also open a project case study. There is no autoplay audio, remote audio asset, extra animation library, or persistent hero animation loop.
+The theory and implementation details come from the supplied capstone defense report. Pages 27–31 describe the data and deployment flow, pages 41–45 cover the camera and training setup, and Table 4.1 summarizes the model comparisons. The [prototype photograph](images/projects/plant-cdpr-hardware.jpg) comes from Figure 2.5. The final-year team is Abdul Basit, Aniqa Firdous, and Abdul Aziz.
 
-## Orange research story
+The story compares a representative bottleneck from [ResNet50](https://arxiv.org/abs/1512.03385) with a representative depthwise-separable block from [MobileNet V1](https://arxiv.org/abs/1704.04861). The diagrams simplify the blocks to show how features move through their layers.
 
-The feature after the opening previews is grounded in Abdul’s [Orange internship report](https://drive.google.com/file/d/1e9IQRd-5p9qpItNWWbcWwtw6fYggAEKN/view), especially sections 3.4.3 (synthetic anomalies and propagation), 3.6 (contributions), and 4.1 (temporal results). It explains directed traffic dependencies, user displacement, overload, and self-supervised ANEMONE/GATv2 detection. The reported 0.963 AUROC is for the five-day temporal model on the synthetic anomaly test set; it is not accuracy or evidence of a deployed controller.
+### The Curiosity Corner
 
-All five-site diagram loads are explicitly illustrative. The final capacity-aware routing step is an exploratory extension, not an evaluated result from the report. It allocates 64 reconnecting users in proportion to spare capacity across four neighbours; the 16 initial disconnections remain. The story plays automatically when at least a quarter of the diagram is visible, advances every 2.4 seconds, and loops. Selecting a step pauses on that state until Play is chosen. Playback pauses offscreen, while the tab is hidden, or behind a project dialog. Reduced motion defaults to manual playback. Automatically changing narration does not generate repeated screen-reader announcements. No operational data, model inference, or network requests run in the browser.
-
-The opening previews are Financial Agent, VoltForge, and Playora. SpatialForge remains in the full project gallery, at the end. Article summaries are grounded in the public RSS article text.
-
-## Plant monitoring and robotics story
-
-The feature immediately after Selected Work uses the supplied `Final Defense Report.pdf`: pages 27–31 for the 7,200-image / 18-class dataset, preprocessing, deployment flow, and integrated prototype; pages 41–45 for the Raspberry Pi camera and training setup; and Table 4.1 on page 61 for model results. The report itself stays local and is excluded by `.gitignore`. The photograph is extracted unchanged from Figure 2.5. The final-year team is credited as Abdul Basit, Aniqa Firdous, and Abdul Aziz. Joystick-guided robot navigation also uses the supplied CV and Abdul’s account of his work.
-
-The story explains the data pipeline, the CNN building blocks, the device-resource trade-off, TensorFlow Lite inference on Raspberry Pi 4, and camera placement on the CDPR. Compact diagrams replace accuracy charts: a ResNet50 bottleneck (1×1 → 3×3 → 1×1 plus identity skip) and a MobileNet V1 depthwise-separable block (per-channel 3×3 filtering → 1×1 channel mixing). They illustrate representative blocks, omit normalization/activations, and are not full network diagrams or drawn to scale. Architecture references: [ResNet](https://arxiv.org/abs/1512.03385) and [MobileNet V1](https://arxiv.org/abs/1704.04861). The five trained models remain documented in the narrative; the deployment step explains the MobileNet-family choice without score callouts. No field-accuracy or device-latency claim is made. Like the Orange feature, it autoplays while visible and allows manual selection, pause/resume, reset, and reduced motion. Illustrated scenes are labelled as such.
-
-## The Curiosity Corner
-
-The playground starts in Ask the model mode, including after reset, so moving over or tapping the board tests a point without adding examples. Visitors can switch to adding Mint and Plum examples to the decision map and choose how many neighbours vote. The answer, highlighted neighbours, and map come from a real nearest-neighbour classifier running locally. Undo and reset make exploration reversible. Mouse, touch, and arrow keys plus Enter/Space are supported, with English/French controls and screen-reader announcements for explicit actions.
-
-The board starts with 16 toy examples and allows up to 64. A cached 128×96 decision field redraws only when data, neighbour count, or board size changes. Pointer updates are coalesced into individual animation frames; there is no idle animation loop. Pixel density is capped at 2, and drawing stops offscreen or in a hidden tab. Examples are not uploaded or persisted.
-
-## Using a custom domain with GitHub Pages
-
-GitHub Pages can keep hosting the site while a domain you own is displayed in the address bar. See [GitHub’s custom-domain setup](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
-
-Once a domain such as `abdulbasit.com` is registered to you:
-
-1. Add the owned domain in this repository’s Settings → Pages → Custom domain.
-2. At the DNS provider, set apex (`@`) A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153` (or use a supported ALIAS/ANAME to `abdul-basit-ai.github.io`).
-3. Point `www` using a CNAME to `abdul-basit-ai.github.io`.
-4. Complete domain verification and enable Enforce HTTPS when GitHub makes it available. Update canonical/Open Graph URLs after the domain works.
-
-The domain is not currently owned or connected; the existing GitHub Pages address and hosting configuration remain active.
+The board starts with 16 examples and supports up to 64. Its cached decision field redraws when examples, neighbour count, or board size change. Visitors can query a point, add examples, undo an addition, or reset the board using pointer, touch, or keyboard input. Examples stay in the current page session.
 
 ## Accessibility and performance
 
-Native dialogs provide keyboard focus containment and Escape-to-close behavior. Filters and learning modes expose pressed state. Mobile navigation exposes expanded state. Pip respects reduced-motion preferences, and the two story animations offer pause controls and stop offscreen or in background tabs. Fonts fall back to system fonts if Google Fonts is unavailable. No tracking or runtime GitHub API calls are used.
+Project case studies use native dialogs. Filters and learning modes expose their pressed state. Mobile navigation exposes its expanded state. Both stories provide pause and reset controls and stop playback offscreen or in hidden tabs. Reduced-motion preferences are respected. Pip flies in once and can play a locally synthesized chirp after an explicit user action.
 
-Verified in headless Chrome at 360, 390, 768, 1024, and 1440 pixels in English and French: no horizontal overflow, project dialogs and Escape behavior, filters, language persistence, mobile navigation, reduced motion, and successful local asset/CV responses. The learning playground was checked for adding examples, changing predictions with neighbour count, query mode, undo/reset, keyboard and touch input, and no idle animation loop. Section order and the footer update date were also checked. Desktop and mobile screenshots were visually reviewed.
-
-The revised opening was also checked for project-preview visibility at 1440×900, zero idle animation-frame requests, keyboard operation and focus restoration for Pip, reduced-motion behavior, and a bird menu contained within the mobile viewport.
-
-The latest interaction checks verify a single arrival flight with options, no scroll flights, visible-only autoplay and looping, manual selection holding its state, pause/resume/reset, and the lab appearing before writing, at ten combinations of language and viewport width.
-
-Each Selected Work illustration has a project-specific workflow preview. A pointer hover or visible keyboard focus activates one card at a time, with pointer hover taking priority. Leaving the card, opening a dialog, scrolling it offscreen, or hiding the tab stops its animations. The effects use CSS rather than a JavaScript animation loop, honor reduced motion, and are decorative illustrations rather than live model execution. Touch still opens the case study directly. The six previews, exclusive activation, keyboard/pointer switching, filter and language updates, offscreen stopping, reduced motion, and mobile tap behavior were checked in Chrome.
+The recorded browser checks covered English and French from 360 to 1440 pixels, including dialog focus, Escape, responsive navigation, language persistence, reduced motion, touch and keyboard use of the classifier, and asset/CV responses. The site has a [successful Pages deployment for the reviewed source revision](https://github.com/abdul-basit-ai/abdul-basit-ai.github.io/actions/runs/45369152856).
