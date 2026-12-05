@@ -1497,7 +1497,7 @@ dialog::backdrop {
     gap:18px;
   }
 }
-/* Personal introduction, education, experience, and writing. */
+
 .hero-copy>.eyebrow { margin-bottom:20px; }
 .hero-copy h1 { font-size:clamp(84px,8vw,120px); line-height:.98; margin-bottom:22px; }
 .hero-copy h1 .serif-word { display:block; }

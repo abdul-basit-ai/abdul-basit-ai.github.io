@@ -1,5 +1,4 @@
 'use strict';
-// Only the current card animates; CSS performs the visual work.
 (() => {
   const grid=document.querySelector('#project-grid');
   const dialog=document.querySelector('#project-dialog');
@@ -42,7 +41,6 @@
     const next=event.relatedTarget;
     focused=next&&grid.contains(next)&&next.matches(':focus-visible')?next.closest('.project-card'):null;update();
   });
-  // Switching to the keyboard releases any previous pointer selection.
   document.addEventListener('keydown',event=>{if(event.key==='Tab'){hovered=null;update();}});
   document.addEventListener('visibilitychange',update);
   dialog.addEventListener('toggle',update);dialog.addEventListener('close',update);

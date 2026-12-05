@@ -1,5 +1,4 @@
 'use strict';
-// Pip makes one arrival flight, then stays on the illustration.
 (() => {
   const bird=document.querySelector('.bird-companion');
   const button=document.querySelector('#pip-button');

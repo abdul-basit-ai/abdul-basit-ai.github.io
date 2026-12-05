@@ -1,4 +1,4 @@
-/* An illustrated studio, with work visible in the opening screen. */
+
 .site-header { height:76px; background:var(--paper); backdrop-filter:none; }
 .hero { padding-top:28px; }
 .hero-layout { grid-template-columns:1fr 1.05fr; gap:26px 58px; padding:0 0 22px; }

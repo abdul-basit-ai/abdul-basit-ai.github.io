@@ -1,0 +1,49 @@
+.project-meta .recent-build { color:#526a3e; display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.recent-build:before { content:''; width:5px; height:5px; border-radius:50%; background:#789956; }
+.project-schematic { width:88%; max-width:470px; height:210px; overflow:visible; }
+.project-schematic text { font:10px var(--display); letter-spacing:.8px; text-anchor:middle; fill:currentColor; }
+.schematic-note { position:absolute; top:42px; left:22px; font-size:9px; color:currentColor; opacity:.6; }
+.visual-robotics { background:#203c39; color:#d5e5c4; }
+.robot-grid { fill:none; stroke:#47605a; stroke-width:1; }
+.robot-observation rect { fill:#2c4b46; stroke:#839c82; stroke-width:1.5; }.robot-observation rect+rect { fill:#203631; }
+.robot-observation path,.apple-stem { stroke:#bed987; stroke-width:2; fill:none; }
+.apple-ripe { fill:#e5a078; stroke:#f7d9bb; stroke-width:1.5; }.other-fruit { fill:#869c68; stroke:#b6cba3; stroke-width:1.5; }
+.robot-signal { fill:none; stroke:#a6c58e; stroke-width:1.5; }.robot-ground { stroke:#809d8c; stroke-width:5; stroke-linecap:round; }
+.robot-base { fill:#bfd0b1; }.robot-arm>path { fill:none; stroke:#c2d3bb; stroke-width:13; stroke-linejoin:round; stroke-linecap:round; }
+.robot-arm circle { fill:#42665b; stroke:#d4dfca; stroke-width:2; }.robot-tool path { stroke:#e9dfbc; stroke-width:6; stroke-linecap:round; }
+.robot-tree { stroke:#7f9e76; stroke-width:4; fill:none; stroke-linecap:round; }.robot-target { fill:none; stroke:#d3ed97; stroke-width:1.5; stroke-dasharray:3 5; opacity:.7; }.robot-target-corner { fill:none; stroke:#b9da91; stroke-width:1.5; }
+.visual-bio { background:#e9e2ef; color:#635172; }
+.rna-backbone path { fill:none; stroke:#9985b0; stroke-width:3; }.rna-backbone path+path { stroke-width:1.5; stroke:#b6a5c4; }
+.rna-base { fill:#758d65; stroke:#f9f8f2; stroke-width:2; }.rna-pair { fill:#ad83ae; }
+.bio-transfer { fill:none; stroke:#9983ac; stroke-width:1.5; }.bio-bond { stroke:#a08aaf; stroke-width:1.6; fill:none; }
+.bio-node { fill:#997ba8; stroke:#f7f3fa; stroke-width:3; }.bio-node:nth-child(even) { fill:#8ca57c; }
+.bio-output>path:first-child { fill:#f8f5fb; stroke:#b8a5c5; stroke-width:1.5; }.bio-output>path+path { fill:none; stroke:#9980ad; stroke-width:3; stroke-linecap:round; }.bio-output circle { fill:#849d70; }
+.visual-care { background:#f0e2d3; color:#755c47; }
+.care-pages rect { fill:#e3cdb4; stroke:#b99b80; stroke-width:1.4; }.care-pages rect+rect { fill:#f1e4d3; }.care-pages .care-doc { fill:#fffaf0; }
+.care-pages path { stroke:#b79c84; stroke-width:2; fill:none; stroke-linecap:round; }.care-pages .care-quote { stroke:#adbf85; stroke-width:7; opacity:.55; }
+.care-route { fill:none; stroke:#b19b7c; stroke-width:1.5; }.care-review circle { fill:#62745a; stroke:#93a27c; stroke-width:1.5; }.care-review path { stroke:#f2f4df; stroke-width:3; fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.care-evidence>rect:first-child { fill:#fcf7ed; stroke:#c2aa91; stroke-width:1.4; }.care-evidence>rect:not(:first-child) { fill:#e9edda; }.care-evidence text { font-size:9px; letter-spacing:0; }
+.pick-thumbnail .robot-schematic { min-width:190px; width:190px; height:100px; transform:translateX(-22px); }.pick-thumbnail .schematic-note { display:none; }
+#project-grid .visual-robotics .workflow-preview { background:#203c39ed; border-color:#74987766; color:#d9ebbf; }
+#project-grid .workflow-active .robot-signal { stroke-dasharray:7 5; animation:portfolio-electricity 1.2s linear infinite; }
+#project-grid .workflow-active .robot-target { animation:recent-target 3.6s ease-in-out infinite; }
+#project-grid .workflow-active .robot-tool { animation:recent-tool 3.6s ease-in-out infinite; }
+#project-grid .workflow-active .rna-base { animation:recent-base 4s ease-in-out infinite; animation-delay:calc(var(--base)*.15s); }
+#project-grid .workflow-active .bio-node { animation:recent-base 4s ease-in-out infinite; animation-delay:calc(1s + var(--node)*.15s); }
+#project-grid .workflow-active .bio-bond { stroke-dasharray:8 4; animation:portfolio-electricity 2s linear infinite; }
+#project-grid .workflow-active .care-quote { animation:recent-quote 4s ease-in-out infinite; }
+#project-grid .workflow-active .care-route { stroke-dasharray:7 5; animation:portfolio-electricity 1.4s linear infinite; }
+#project-grid .workflow-active .care-evidence>rect:not(:first-child) { animation:recent-quote 4s ease-in-out infinite; animation-delay:2s; }
+@keyframes recent-target { 0%,100% { opacity:.45; } 35%,75% { opacity:1; stroke-width:3; } }
+@keyframes recent-tool { 0%,15%,100% { transform:translate(0,0); } 40%,70% { transform:translate(-3px,8px); } }
+@keyframes recent-base { 0%,100% { opacity:.55; } 20%,45% { opacity:1; stroke:#ecf5cc; stroke-width:4; } }
+@keyframes recent-quote { 0%,100% { opacity:.4; } 25%,65% { opacity:1; } }
+.recent-hackathons { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; margin-top:32px; }
+.recent-hackathons article { padding:23px; border:1px solid #cbd4c1; border-radius:8px; background:#f5f7f0; }
+.recent-hackathons .eyebrow { font-size:9px; color:#60734e; line-height:1.6; }
+.recent-hackathons h3 { font:500 23px/1.2 var(--display); letter-spacing:-.7px; margin:10px 0 12px; }
+.recent-hackathons p { color:var(--muted); font-size:13px; margin:0 0 18px; }
+.recent-hackathons button { background:none; padding:0 0 2px; font-size:12px; }
+@media(max-width:900px) { .recent-hackathons { gap:12px; }.recent-hackathons article { padding:18px; }.recent-hackathons h3 { font-size:21px; } }
+@media(max-width:760px) { .recent-hackathons { grid-template-columns:1fr; }.recent-hackathons article { padding:23px; }.project-schematic { width:92%; }.schematic-note { left:15px; font-size:8px; } }
+@media(prefers-reduced-motion:reduce) { #project-grid .workflow-active .project-schematic * { animation:none!important; } }
