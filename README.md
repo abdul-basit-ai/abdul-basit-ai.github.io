@@ -1,12 +1,20 @@
+<div align="center">
+
 # Abdul Basit · AI engineering portfolio
 
 **A bilingual portfolio of applied research, AI systems, and interactive experiments.**
+
+</div>
 
 > **Problem.** A list of project names leaves readers guessing what was built, what was tested, and where to find the evidence.
 >
 > **Approach.** Give each selected project a short case study that explains its question, implementation, outcome, and limits. Let visitors explore two research stories and change the inputs to a small classifier in their browser.
 
+<div align="center">
+
 [Open the portfolio](https://abdul-basit-ai.github.io/) · [Selected work](https://abdul-basit-ai.github.io/#work) · [Run locally](#run-locally) · [Editing guide](#editing)
+
+</div>
 
 <p align="center">
   <img src="images/curiosity-landscape.webp" width="720" alt="Original illustrated landscape from the portfolio opening">
