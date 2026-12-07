@@ -31,7 +31,7 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - [x] Commit and push only reviewed portfolio changes.
 - [x] Confirm the Pages rollout and publish the completed worklog.
 
-- [ ] Publish and verify the centered main README opening.
+- [x] Publish and verify the centered main README opening.
 
 ## Decisions
 
@@ -63,4 +63,4 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - Work is complete. This final worklog is published in a documentation-only follow-up; the verified site implementation is unchanged.
 - The user's local .gitignore patterns remain intact and unstaged. No FYP report, academic records, interview preparation, or other private files were committed.
 
-The main README alignment update is prepared.
+The centered main README opening was published and verified on `main`. Only Markdown alignment was changed in the README.
