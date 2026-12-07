@@ -14,6 +14,8 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - Use public repository evidence without inventing results, job changes, awards, or production claims.
 - User confirmed this update should cover GitHub projects only; no additional off-GitHub work is being sought or added.
 
+- Match the centered AI-Bio-Hackathon header in the main README.
+
 ## Owners
 
 - Root: repository review, project curation, site implementation, integration, validation, worklog, and publication.
@@ -29,6 +31,8 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - [x] Commit and push only reviewed portfolio changes.
 - [x] Confirm the Pages rollout and publish the completed worklog.
 
+- [ ] Publish and verify the centered main README opening.
+
 ## Decisions
 
 - 2026-12-05: Retain the buildless GitHub Pages site and its existing visual direction; this request is a project/content update, not another redesign.
@@ -40,6 +44,8 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - 2026-12-05: Robotics remains an inspection/training and offline-assistance case study, not measured hardware picking success. RNA binding uses locked neighbourhood evaluation; post-hoc GNN_prior is not presented as a locked result. Mo is a synthetic-document prototype, with no clinical-performance or currently live-demo claim.
 - 2026-12-05: Remote main advanced to ed810dc with a README-only refresh. Preserve its evidence-first guide and integrate the December project updates into that structure. Rebase the site update onto current remote main before publication.
 - 2026-12-05: Keep the user's pre-existing .gitignore changes local and out of the portfolio commit; their patterns remain intact, with its comment removed as requested.
+
+- Center the title and any opening subtitle, badges, or quick links. Preserve the wording and use the existing alignment for the remaining content.
 
 ## State
 
@@ -56,3 +62,5 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 - Live Chrome verification passed at https://abdul-basit-ai.github.io/: nine projects, 5 December footer date, functioning Robotics filter and apple-picking case study, and no page errors.
 - Work is complete. This final worklog is published in a documentation-only follow-up; the verified site implementation is unchanged.
 - The user's local .gitignore patterns remain intact and unstaged. No FYP report, academic records, interview preparation, or other private files were committed.
+
+The main README alignment update is prepared.
