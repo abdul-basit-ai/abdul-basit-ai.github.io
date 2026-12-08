@@ -39,8 +39,8 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## Unfinished work
 
-- [ ] Commit and push the completed hiring refresh and refinements to main.
-- [ ] Verify the remote revision and GitHub Pages rollout, then record the publication result.
+- [x] Commit and push the completed hiring refresh and refinements to main.
+- [x] Verify the remote revision and GitHub Pages rollout, then record the publication result.
 - [x] Complete the simpler introduction, AI-security featured swap, hackathon heading, and institution logos/durations.
 - [x] Verify the changed content and responsive credential layout in English/French.
 - [x] Apply the requested names and six-project featured selection with vision third.
@@ -89,6 +89,8 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## State
 
+- 2026-12-08: Publication complete. GitHub confirms main contains implementation a4bf487640bd6f53e3c4ff1ba7ab36b5e9053ac1. Pages run 48087705327 completed successfully: https://github.com/abdul-basit-ai/abdul-basit-ai.github.io/actions/runs/48087705327. Live Chromium verification at https://abdul-basit-ai.github.io/ returned HTTP 200, six featured cases in the requested order, the simpler introduction, three loaded credential logos, the Hackathons & experiments heading, no large landscape, and no page errors. This verification record is a documentation-only follow-up; the verified site source is unchanged.
+- 2026-12-08: Implementation a4bf487640bd6f53e3c4ff1ba7ab36b5e9053ac1 committed and pushed successfully to origin/main. All 18 reviewed site/documentation/asset files are included; .gitignore is the only remaining local modification. Local and remote tracking main match. GitHub Pages rollout verification is in progress.
 - 2026-12-08: Publication authorized. Local main and the reviewed change list were inspected; only the known site/documentation files and imported public assets will be staged. Fetching the current remote before committing; the user's .gitignore remains excluded.
 - 2026-12-08: Follow-up changes complete locally: simpler bilingual introduction; AI security replaces Playora as the sixth featured case; Hackathons & experiments replaces the curiosity/lab heading and navigation label; three official-source logos and user-supplied MSc/internship/project durations appear in the opening, with durations also added to the relevant education/experience entries. Playora remains in all projects and the hackathon section.
 - 2026-12-08: Ten width/language checks passed for the new copy, logo loading, durations, six featured cases, hackathon navigation, and clipping/overflow. The full collection still includes Playora, the security case opens through its existing URL, and Escape closes correctly. No page errors or HTTP failures were observed. Desktop and English/French mobile screenshots were inspected. Three logos total 20,643 bytes; the initial oversized Orange JPEG was replaced with Orange's official small responsive SVG. No commit, push, or publication was performed.
