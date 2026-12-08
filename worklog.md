@@ -4,13 +4,24 @@
 
 Update the portfolio with evidence from Abdul Basit's newer public GitHub projects, preserve its interactive design, verify the changes, and publish to the existing GitHub Pages repository.
 
+Current task (2026-12-08): review the portfolio as HR, a technical recruiter, a senior AI engineer, and an AI manager; report strengths, weaknesses, and prioritized improvements without changing the site.
+
+Current implementation task (2026-12-08): rescan changed public GitHub projects and improve the bilingual portfolio for early-career to early-mid-level AI / Applied AI / ML Engineer applications, preserving its personality and evidence boundaries.
+
+Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to Circuit Design Agent, make the vision case third, replace the large opening landscape with a compact introduction, and show six smaller featured cases.
+
 ## Current instructions
 
+- The user explicitly requested pushing the completed portfolio changes to main. Commit and publish the reviewed site files and this worklog; exclude the user's pre-existing .gitignore modification and all private/ignored files.
+- Rename the former curiosity/lab section to Hackathons & experiments. Add small Orange, IBISC, and Paris-Saclay logos beside the opening credentials. User-supplied durations are MSc 2 years, Orange internship 6 months, and IBISC project 6 months; present these in both languages.
+- Use concise hero copy about turning ideas into working AI systems. Feature AI security instead of Playora; keep Playora accessible in the full collection.
+- The earlier assessment is complete. The user now authorizes repository rescanning and portfolio implementation. Preserve the user's existing changes and reconcile the earlier findings with current evidence.
+- Do not invent availability, working-language proficiency, work authorization, individual team ownership, production results, or project validation.
 - Maintain this single root worklog and preserve earlier decisions.
 - Keep code and repository files free of comments; remove existing source comments encountered during this update.
 - Preserve bilingual content, accessible dialogs, exclusive workflow previews, the static bird with its arrival flight, and the existing story/playground behavior.
 - Keep the FYP report and other ignored private files local. Preserve the user's uncommitted ignore rules.
-- Financial Agent remains before VoltForge in opening previews; SpatialForge remains last in Selected Work. Edge AI follows Selected Work; Curiosity Corner follows writing.
+- Finance Agent comes first, Circuit Design Agent second, and the vision case third. Show six compact featured cases. Remove the large homepage landscape and duplicate opening project previews; keep Pip in a small dock. SpatialForge remains last in the full collection, experience follows featured work, and Curiosity Corner follows writing.
 - Use public repository evidence without inventing results, job changes, awards, or production claims.
 - User confirmed this update should cover GitHub projects only; no additional off-GitHub work is being sought or added.
 
@@ -18,11 +29,29 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 
 ## Owners
 
+- Root owns the latest naming, opening layout, featured selection, and verification refinements; prior evidence lanes are complete and their findings remain authoritative.
+- Root is the assembler and owns all portfolio edits, worklog updates, evidence integration, and final verification.
+- systems_evidence owns read-only review of Ledger, VoltForge, Mo, and FeedIntel public repositories; no file edits.
+- research_evidence owns read-only review of RNA binding, robotics, multimodal vision, Playora, and SpatialForge public repositories; no file edits.
+- Root owns the current four-perspective portfolio review and all review-related worklog updates.
 - Root: repository review, project curation, site implementation, integration, validation, worklog, and publication.
 - new_repo_research: completed public evidence audit of Physical-AI-Robotics-Hackathon, AI-Bio-Hackathon, and Aws-Alan-Qovery-Hackathon---Doctineers; no file changes. Root assembles and publishes.
 
 ## Unfinished work
 
+- [ ] Commit and push the completed hiring refresh and refinements to main.
+- [ ] Verify the remote revision and GitHub Pages rollout, then record the publication result.
+- [x] Complete the simpler introduction, AI-security featured swap, hackathon heading, and institution logos/durations.
+- [x] Verify the changed content and responsive credential layout in English/French.
+- [x] Apply the requested names and six-project featured selection with vision third.
+- [x] Reformat the opening and compact the project cards while preserving accessibility and existing interactions.
+- [x] Verify desktop/mobile, both languages, project links, filters, and Pip; update documentation.
+- [x] Reconcile the current portfolio checkout and remote repository with changed public project evidence.
+- [x] Implement clearer role positioning, earlier credentials, focused project browsing, visible results, ownership context, actual artifacts, and shareable cases in both languages.
+- [x] Verify desktop/mobile, both languages, direct links/history, filters, keyboard/focus behavior, retained interactions, assets, and content accuracy.
+- [x] Report the finished changes and any publication status accurately.
+- [x] Inspect current portfolio content, visual hierarchy, and hiring evidence.
+- [x] Deliver a specific four-perspective assessment with prioritized recommendations and stated verification limits.
 - [x] Audit current public repositories and identify missing or materially changed projects.
 - [x] Refresh bilingual case studies, project visuals, workflow previews, and relevant introductory content.
 - [x] Remove existing source comments while preserving behavior and ignore patterns.
@@ -35,6 +64,17 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 
 ## Decisions
 
+- 2026-12-08: Apply the user's subsequent heading and credential guidance to the ongoing refinement. Use actual official logo assets with preserved proportions; the durations are supplied directly by the user rather than inferred from calendar labels.
+- 2026-12-08: Replace the rejected tool/domain-list introduction with a shorter English/French statement about research, experimentation, and engineering. Swap AI security into the sixth featured position while retaining Playora and existing case URLs.
+- 2026-12-08: The latest user guidance replaces the previous three-project default and large landscape. Keep established case IDs and URLs so naming changes preserve shared links. Select Finance Agent, Circuit Design Agent, vision, robotics, RNA binding, and Playora as the six featured cases.
+- 2026-12-08: Fast-forwarded to c05deb4, preserving the remote centered README and its worklog entries. A worklog-only stash restored cleanly; the user's .gitignore was untouched.
+- 2026-12-08: Default the gallery to Ledger, VoltForge, and robotics; make all ten cases available through explicit filters and a view-all control. This shortens the initial hiring path while preserving project access and SpatialForge last.
+- 2026-12-08: Update robotics to Robotic-Arm-Imitation-Learning and separate Abdul's previously documented inspection/ACT-tooling/pick-assist contribution from teammate-authored V4 results. Replay metrics, physical footage, and unscored hardware success remain distinct.
+- 2026-12-08: Add the public AI security project with development-selection versus final-test limits. Use real source-pinned figures and an actual Playora screenshot; label Ledger's synthetic arithmetic illustration honestly. Do not invent application screenshots or production validation.
+- 2026-12-08: Preserve Pip's one-time flight, but leave its panel closed until interaction so it cannot cover mobile hiring content automatically.
+- 2026-12-08: The latest request supersedes assessment-only scope. Root assembles two independent read-only evidence lanes and owns every implementation edit; no overlapping file ownership. Prior design preferences remain unless a specific hiring improvement requires adjustment.
+- 2026-12-08: Assess the existing site and source without implementing recommendations. Prior publication work remains recorded below; it does not authorize a new publication for this review.
+- 2026-12-08: Prioritize visible hiring evidence, role focus, explicit individual ownership, and accessible project results. Preserve the distinctive visual identity and honest validation limits; recommend improvements without inventing production outcomes or changing project ordering during this assessment.
 - 2026-12-05: Retain the buildless GitHub Pages site and its existing visual direction; this request is a project/content update, not another redesign.
 - 2026-12-05: The checkout starts at 00ac61f with a user-modified .gitignore and no prior worklog. Preserve its private-path rules; remove only its comment to meet the new no-comments instruction.
 - Earlier implemented preferences: Ask the model is the playground default, decision regions use medium contrast, CNN architecture diagrams replace plant-model score bars, and the FYP PDF is excluded from Git.
@@ -49,6 +89,24 @@ Update the portfolio with evidence from Abdul Basit's newer public GitHub projec
 
 ## State
 
+- 2026-12-08: Publication authorized. Local main and the reviewed change list were inspected; only the known site/documentation files and imported public assets will be staged. Fetching the current remote before committing; the user's .gitignore remains excluded.
+- 2026-12-08: Follow-up changes complete locally: simpler bilingual introduction; AI security replaces Playora as the sixth featured case; Hackathons & experiments replaces the curiosity/lab heading and navigation label; three official-source logos and user-supplied MSc/internship/project durations appear in the opening, with durations also added to the relevant education/experience entries. Playora remains in all projects and the hackathon section.
+- 2026-12-08: Ten width/language checks passed for the new copy, logo loading, durations, six featured cases, hackathon navigation, and clipping/overflow. The full collection still includes Playora, the security case opens through its existing URL, and Escape closes correctly. No page errors or HTTP failures were observed. Desktop and English/French mobile screenshots were inspected. Three logos total 20,643 bytes; the initial oversized Orange JPEG was replaced with Orange's official small responsive SVG. No commit, push, or publication was performed.
+- 2026-12-08: Follow-up copy and featured selection edits are in progress. The previous naming, compact opening, and other local changes remain intact.
+- 2026-12-08: Latest refinement complete locally. Finance Agent and Circuit Design Agent are renamed throughout current site text; existing case IDs remain compatible. Featured order is finance, circuit design, vision, robotics, RNA, and Playora. The landscape and duplicate opening previews were removed, the introduction uses two compact text columns on desktop, and Pip retains its arrival and interactions in a small dock.
+- 2026-12-08: Six compact cards render in two desktop rows, with smaller artwork and readable summaries/results. Featured work now starts near y=560 instead of y=901 in the prior iteration; desktop hero height is about 415 px. The six-case view starts experience near y=1,825 despite exposing twice as many featured projects.
+- 2026-12-08: Ten width/language checks and all twenty case/language checks passed again, including filters, old direct URLs, refresh, history, clipboard feedback, focus restoration, both CVs, Pip, story controls, classifier interactions, and reduced motion. No page errors or HTTP failures were observed. Final desktop and French mobile screenshots, syntax, whitespace, no-comment scan, and hero structure checks passed. Documentation reflects the compact opening and six featured cases. No commit, push, or publication was performed.
+- 2026-12-08: Latest refinement started from the tested local hiring refresh. Existing source changes and the user's .gitignore modification are preserved; publication remains pending.
+- 2026-12-08: Hiring refresh implementation and local verification are complete. A final focused check confirmed direct-link close scrolls to the work section and exactly one normal-motion preview runs at a time. JavaScript syntax, whitespace, and no-comment scans passed. The latest remote README alignment and worklog history are preserved. No commit, push, or new public deployment was performed; preview is served at http://127.0.0.1:8765/ in session 16646. The user's .gitignore modification remains untouched.
+- 2026-12-08: Ten responsive/language combinations passed at 360, 390, 768, 1024, and 1440 px. Twenty case/language checks passed, including images, direct URLs, refresh, close, browser history, clipboard feedback, focus restoration, filters, and both CV responses. Preserved navigation, Pip, story controls, prototype photo, classifier mouse/keyboard/undo/reset, and reduced motion passed; no browser page errors or HTTP failures were observed.
+- 2026-12-08: Desktop initial page height is about 8,064 px and experience begins near y=1,943, versus about 10,249 and y=5,727 before. At 390 px, English initial height is about 13,813 versus 16,604 before. All ten projects remain available through filters. Eight locally imported evidence assets total 678,975 bytes and load only when their case images are needed.
+- 2026-12-08: Both evidence lanes reviewed their integrated English/French cases and found no material unsupported claims. Root checked the new AI-security claims against the public watermark log, model-reference validation, and checkpoint verification record. Desktop/mobile screenshots were visually inspected.
+- 2026-12-08: Both read-only evidence lanes completed. Public project revisions and validation artifacts were reviewed. Portfolio metadata, hero credentials, featured browsing, shareable history-aware dialogs, contribution/context text, and engineering decisions are implemented; asset import and browser verification are in progress.
+- 2026-12-08: Implementation rescan started at local dc09dda. Existing local changes are .gitignore and the prior review's worklog additions. No source changes have been made yet.
+- 2026-12-08: Review started. The existing worklog was read; git status shows only the user's pre-existing .gitignore modification before this worklog update. The public URL could not be opened through the web text tool; local source is available for inspection.
+- 2026-12-08: Live review completed with cached Playwright after approved network escalation. Inspected full desktop layout, English/French mobile screenshots at 390 px, Ledger and French RNA dialogs, mobile navigation, and the visible classifier. Desktop loaded HTTP 200 without observed page errors; both CV links returned HTTP 200 application/pdf. No mobile horizontal overflow was observed in either language.
+- 2026-12-08: At 1440 px, page height is about 10,249 px and education/experience begins at y=5,727; at 390 px, height is about 16,604 px and education/experience begins at y=9,131. Project dialogs leave the URL unchanged; key results remain behind project clicks. Findings distinguish portfolio evidence from independently verified project correctness or production readiness.
+- 2026-12-08: Assessment prepared for all four requested hiring perspectives with strengths, weaknesses, and prioritized formatting/content recommendations. Site source and deployed content are unchanged; only this required worklog was edited. The user's pre-existing .gitignore changes remain intact. No commit or publication performed.
 - Repository inspected in C:/Users/PMLS/Projects/abdul-basit-ai.github.io.
 - Initial gallery contained VoltForge, Playora, Financial Agent, multimodal vision research, FeedIntel, and SpatialForge; the refreshed gallery adds selective apple picking, RNA–protein binding, and Mo.
 - Public repository discovery completed. Research lane delivered supported briefs for all three new public projects, including event context, implemented work, measured evidence, and limits. Root reviewed existing selected-project READMEs and text-guided video retrieval.

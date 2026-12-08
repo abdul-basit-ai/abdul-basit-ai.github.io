@@ -5,7 +5,7 @@
   const panel=document.querySelector('#pip-panel');
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
   let animation,overlay,arrived=false;
-  function settle(showOptions=true){
+  function settle(showOptions=false){
     animation=undefined;overlay?.remove();overlay=undefined;
     bird.classList.remove('pip-travelling','pip-docked','pip-dock-left');
     arrived=true;
