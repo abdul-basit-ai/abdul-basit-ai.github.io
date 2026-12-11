@@ -14,9 +14,11 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Current instructions
 
+- The user has now explicitly approved the narrow Bahria caption change and its push to main: Engineering degree · Washington Accord, with the corresponding French copy. General preview-first approval remains required for unrelated future changes.
+- Show changes in a local preview first and wait for the user's explicit approval before each future push to main or public deployment. This supersedes any earlier standing publication authorization, including documentation-only follow-ups.
 - The latest user-provided employment update authorizes adding Rovactis Technologies as full-time AI Engineer; use only supplied or existing verified details, without inferring dates, responsibilities, or results. Replace the Orange Research internship wording with Internship in both languages and preserve the six-month duration.
 - The user supplied Rovactis dates as August 2023 to July 2024. Keep Orange, Rovactis, IBISC, Paris-Saclay, and Bahria in the requested opening order even though that is not strict chronology.
-- The user explicitly requested pushing the completed portfolio changes to main. Commit and publish the reviewed site files and this worklog; exclude the user's pre-existing .gitignore modification and all private/ignored files.
+- The earlier requested publication is complete. Future publication requires approval after local preview; always exclude the user's pre-existing .gitignore modification and private/ignored files.
 - Rename the former curiosity/lab section to Hackathons & experiments. Add small Orange, IBISC, and Paris-Saclay logos beside the opening credentials. User-supplied durations are MSc 2 years, Orange internship 6 months, and IBISC project 6 months; present these in both languages.
 - Use concise hero copy about turning ideas into working AI systems. Feature AI security instead of Playora; keep Playora accessible in the full collection.
 - The earlier assessment is complete. The user now authorizes repository rescanning and portfolio implementation. Preserve the user's existing changes and reconcile the earlier findings with current evidence.
@@ -72,6 +74,8 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Decisions
 
+- 2026-12-11: Apply the Washington Accord wording supplied by the user only to the opening Bahria caption, preserving the detailed electrical-engineering degree entry. The current message expressly authorizes this change and its push; do not extend that approval to unrelated edits or later publication.
+- 2026-12-11: The user requires local review before publication. Keep the current publication unchanged and provide the running local preview; do not infer push permission from the earlier completed push request.
 - 2026-12-11: Treat the user's direct employment statement as authoritative for company, role, and full-time status. Check the existing linked CV for dates before asking for missing information; leave unsupplied dates and achievements out. Preserve all prior project, privacy, and local-ignore boundaries.
 - 2026-12-08: Apply the user's subsequent heading and credential guidance to the ongoing refinement. Use actual official logo assets with preserved proportions; the durations are supplied directly by the user rather than inferred from calendar labels.
 - 2026-12-08: Replace the rejected tool/domain-list introduction with a shorter English/French statement about research, experimentation, and engineering. Swap AI security into the sixth featured position while retaining Playora and existing case URLs.
@@ -98,6 +102,9 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## State
 
+- 2026-12-11: The revised caption passed English/French checks at 1440, 390, and 360 px with no horizontal overflow or clipped credential text. Whitespace validation passed. Only index.html and the required worklog are included in this authorized publication.
+- 2026-12-11: Bahria caption updated to Engineering degree · Washington Accord and Diplôme en ingénierie · Accord de Washington. The existing locally recorded preview-first policy is preserved. Preparing the explicitly requested narrow push after checking the revised text and layout; .gitignore remains excluded.
+- 2026-12-11: Preview-first instruction recorded locally without a commit or push. http://127.0.0.1:8765/ returned HTTP 200. The preceding profile update was already published; no rollback was requested or performed.
 - 2026-12-11: Publication complete. Pages run 48850418152 succeeded: https://github.com/abdul-basit-ai/abdul-basit-ai.github.io/actions/runs/48850418152. Live Chromium verification returned HTTP 200 and confirmed the requested five-item order, Internship wording, full-time Rovactis AI Engineer role dated August 2023–July 2024, five loaded logos including the correct Bahria emblem, French translations, 11 December footer date, no mobile overflow, and no page errors. This verification record is a documentation-only follow-up; the verified site source is unchanged.
 - 2026-12-11: Implementation 9f7e0a986f3364cfe47c5a593888da34197f3300 committed and pushed successfully to main. Remote tracking and local main match; .gitignore is the only pre-existing local modification. GitHub Pages rollout verification is in progress.
 - 2026-12-11: Local verification passed fourteen width/language combinations at 360, 390, 521, 768, 1024, 1101, and 1440 px. Five credential links, logo loading, Orange wording, Rovactis full-time status and exact dates, experience order, footer date, existing project dialog, and IBISC accordion were checked. No clipping, horizontal overflow, page errors, or HTTP failures were observed. Desktop and French mobile screenshots were visually inspected; static asset, duplicate-ID, no-comment, and whitespace checks passed. Only index.html, css/hiring.css, README.md, worklog.md, and the two public logos are being prepared for publication; .gitignore remains excluded.
