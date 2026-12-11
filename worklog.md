@@ -14,6 +14,9 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Current instructions
 
+- Latest user correction: move the former Bahria research-assistant duties and related edge AI/robotics project attribution to Rovactis Technologies. Remove that assistant experience; retain Bahria engineering education, original team credits, and source provenance. The user explicitly authorized pushing this completed update to main after validation.
+
+- Show Rovactis as AI Engineer · Full-time · 1 year, with French 1 an, in the opening and experience entry. The user subsequently authorized pushing the completed duration and attribution corrections to main.
 - The user has now explicitly approved the narrow Bahria caption change and its push to main: Engineering degree · Washington Accord, with the corresponding French copy. General preview-first approval remains required for unrelated future changes.
 - Show changes in a local preview first and wait for the user's explicit approval before each future push to main or public deployment. This supersedes any earlier standing publication authorization, including documentation-only follow-ups.
 - The latest user-provided employment update authorizes adding Rovactis Technologies as full-time AI Engineer; use only supplied or existing verified details, without inferring dates, responsibilities, or results. Replace the Orange Research internship wording with Internship in both languages and preserve the six-month duration.
@@ -46,6 +49,10 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Unfinished work
 
+- [x] Move existing edge AI/robotics duties and project attribution to Rovactis; retain Bahria education.
+- [x] Verify bilingual responsive content, role duration, accordion, logos, project dialog and education preservation.
+- [ ] Push the validated correction to main (explicitly authorized; commit prepared for publication).
+
 - [x] Update the five opening credentials, Orange wording, and Rovactis experience in English/French.
 - [x] Add appropriate verified logos and verify the expanded desktop/mobile layout and links.
 - [x] Publish the 11 December update to main and verify the live page.
@@ -73,6 +80,8 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 - [x] Publish and verify the centered main README opening.
 
 ## Decisions
+
+- 2026-12-11: User corrected the former Bahria assistant attribution to Rovactis Technologies. Existing duties now sit within the one-year AI Engineer role (August 2023?July 2024); related story names Rovactis. Academic education, report provenance and team credits remain intact. Latest explicit push authorization supersedes the pending local-only status for these corrections.
 
 - 2026-12-11: Apply the Washington Accord wording supplied by the user only to the opening Bahria caption, preserving the detailed electrical-engineering degree entry. The current message expressly authorizes this change and its push; do not extend that approval to unrelated edits or later publication.
 - 2026-12-11: The user requires local review before publication. Keep the current publication unchanged and provide the running local preview; do not infer push permission from the earlier completed push request.
@@ -102,6 +111,10 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## State
 
+- Current correction validated locally across seven widths (360 to 1440 pixels) in English/French: Rovactis is expandable with existing CNN, Raspberry Pi and robotics duties; duplicate Bahria assistant removed. Both story languages name Rovactis; Bahria education and original team/source credits remain. Accordion, duration, dates, assets, dialog and overflow checks passed without page/HTTP errors. French mobile screenshot inspected. Authorized publication is the next operation; pre-existing .gitignore changes remain excluded.
+
+- 2026-12-11: Added the user-requested one-year Rovactis duration in English and French in both locations, preserving August 2023–July 2024 dates. Desktop/mobile checks at 1440, 390, and 360 px passed in both languages. Preview is running at http://127.0.0.1:8765/. No commit or push was performed; awaiting explicit publication approval per the preview-first instruction.
+- 2026-12-11: Approved caption update committed as 46564f61e0b7cfaad13e4efe521350da03537a6f and pushed successfully to origin/main. The user's .gitignore changes were excluded. This final status note remains local; no additional documentation-only push is authorized under the preview-first instruction. Public deployment completion has not been checked for this revision.
 - 2026-12-11: The revised caption passed English/French checks at 1440, 390, and 360 px with no horizontal overflow or clipped credential text. Whitespace validation passed. Only index.html and the required worklog are included in this authorized publication.
 - 2026-12-11: Bahria caption updated to Engineering degree · Washington Accord and Diplôme en ingénierie · Accord de Washington. The existing locally recorded preview-first policy is preserved. Preparing the explicitly requested narrow push after checking the revised text and layout; .gitignore remains excluded.
 - 2026-12-11: Preview-first instruction recorded locally without a commit or push. http://127.0.0.1:8765/ returned HTTP 200. The preceding profile update was already published; no rollback was requested or performed.

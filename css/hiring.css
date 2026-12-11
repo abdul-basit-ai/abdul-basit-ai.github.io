@@ -87,10 +87,7 @@
 .education-brand { display:flex; align-items:center; gap:12px; margin:14px 0 10px; }
 .education-brand img { width:42px; height:42px; object-fit:contain; flex:none; }
 .education-brand h4 { margin:0; }
-.experience-static { display:flex; align-items:center; gap:14px; padding:18px; }
-.experience-static .experience-summary { flex:1; min-width:0; }
-.experience-static .company-logo { object-fit:contain; background:#fff; padding:3px; border-color:var(--line); }
-.experience-static .experience-date { margin-left:auto; }
+.chapter-company .company-logo { object-fit:contain; background:#fff; padding:3px; border-color:var(--line); }
 .experience-body { padding-left:24px; }
 .experience-body .tags { margin-bottom:16px; }
 .experience-item summary { padding:18px; }
@@ -147,9 +144,6 @@
   .hero-credentials strong { font-size:12px; }
   .hero-credentials span { font-size:11px; }
   .hero-credentials a { padding:0; gap:7px; }
-  .experience-static { flex-wrap:wrap; }
-  .experience-static .experience-summary { flex-basis:calc(100% - 74px); }
-  .experience-static .experience-date { margin-left:60px; padding-left:0; }
   .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 @media(max-width:760px) {
@@ -218,8 +212,6 @@
   .pip-dock .pip-panel { bottom:58px; }
   .experience-item summary { padding:16px; }
   .experience-item .experience-date { padding-left:48px; }
-  .experience-static { padding:16px; }
-  .experience-static .experience-date { margin-left:52px; padding-left:0; }
   .dialog-body { padding:28px 20px; }
   .case-heading { padding-right:15px; }
   .case-heading .eyebrow { padding-right:28px; font-size:11px; }
