@@ -10,8 +10,12 @@ Current implementation task (2026-12-08): rescan changed public GitHub projects 
 
 Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to Circuit Design Agent, make the vision case third, replace the large opening landscape with a compact introduction, and show six smaller featured cases.
 
+Current update (2026-12-11): change the Orange credential to Internship, add the user's full-time AI Engineer experience at Rovactis Technologies, and show opening credentials in the order Orange, Rovactis, IBISC, Paris-Saclay, and Bahria engineering with its logo.
+
 ## Current instructions
 
+- The latest user-provided employment update authorizes adding Rovactis Technologies as full-time AI Engineer; use only supplied or existing verified details, without inferring dates, responsibilities, or results. Replace the Orange Research internship wording with Internship in both languages and preserve the six-month duration.
+- The user supplied Rovactis dates as August 2023 to July 2024. Keep Orange, Rovactis, IBISC, Paris-Saclay, and Bahria in the requested opening order even though that is not strict chronology.
 - The user explicitly requested pushing the completed portfolio changes to main. Commit and publish the reviewed site files and this worklog; exclude the user's pre-existing .gitignore modification and all private/ignored files.
 - Rename the former curiosity/lab section to Hackathons & experiments. Add small Orange, IBISC, and Paris-Saclay logos beside the opening credentials. User-supplied durations are MSc 2 years, Orange internship 6 months, and IBISC project 6 months; present these in both languages.
 - Use concise hero copy about turning ideas into working AI systems. Feature AI security instead of Playora; keep Playora accessible in the full collection.
@@ -29,6 +33,7 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## Owners
 
+- Root owns the 11 December credential/employment update and its validation; earlier evidence lanes remain complete.
 - Root owns the latest naming, opening layout, featured selection, and verification refinements; prior evidence lanes are complete and their findings remain authoritative.
 - Root is the assembler and owns all portfolio edits, worklog updates, evidence integration, and final verification.
 - systems_evidence owns read-only review of Ledger, VoltForge, Mo, and FeedIntel public repositories; no file edits.
@@ -39,6 +44,9 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## Unfinished work
 
+- [x] Update the five opening credentials, Orange wording, and Rovactis experience in English/French.
+- [x] Add appropriate verified logos and verify the expanded desktop/mobile layout and links.
+- [ ] Publish the 11 December update to main and verify the live page.
 - [x] Commit and push the completed hiring refresh and refinements to main.
 - [x] Verify the remote revision and GitHub Pages rollout, then record the publication result.
 - [x] Complete the simpler introduction, AI-security featured swap, hackathon heading, and institution logos/durations.
@@ -64,6 +72,7 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## Decisions
 
+- 2026-12-11: Treat the user's direct employment statement as authoritative for company, role, and full-time status. Check the existing linked CV for dates before asking for missing information; leave unsupplied dates and achievements out. Preserve all prior project, privacy, and local-ignore boundaries.
 - 2026-12-08: Apply the user's subsequent heading and credential guidance to the ongoing refinement. Use actual official logo assets with preserved proportions; the durations are supplied directly by the user rather than inferred from calendar labels.
 - 2026-12-08: Replace the rejected tool/domain-list introduction with a shorter English/French statement about research, experimentation, and engineering. Swap AI security into the sixth featured position while retaining Playora and existing case URLs.
 - 2026-12-08: The latest user guidance replaces the previous three-project default and large landscape. Keep established case IDs and URLs so naming changes preserve shared links. Select Finance Agent, Circuit Design Agent, vision, robotics, RNA binding, and Playora as the six featured cases.
@@ -89,6 +98,10 @@ Latest refinement (2026-12-08): rename Ledger to Finance Agent and VoltForge to 
 
 ## State
 
+- 2026-12-11: Local verification passed fourteen width/language combinations at 360, 390, 521, 768, 1024, 1101, and 1440 px. Five credential links, logo loading, Orange wording, Rovactis full-time status and exact dates, experience order, footer date, existing project dialog, and IBISC accordion were checked. No clipping, horizontal overflow, page errors, or HTTP failures were observed. Desktop and French mobile screenshots were visually inspected; static asset, duplicate-ID, no-comment, and whitespace checks passed. Only index.html, css/hiring.css, README.md, worklog.md, and the two public logos are being prepared for publication; .gitignore remains excluded.
+- 2026-12-11: Recovery check confirmed the interruption saved only worklog changes and an initial Bahria asset. Implementation is now in place: five ordered credentials, plain Internship/Stage wording, a full-time Rovactis AI Engineer entry dated August 2023–July 2024, and Bahria engineering with its official header emblem. Rovactis uses its official website logo. An unrelated Bahria placeholder was rejected during visual inspection and replaced with the actual emblem before publication. Responsive verification is in progress.
+- 2026-12-11: The linked CVs contain the existing Orange/IBISC/Bahria experience but no Rovactis entry. The user supplied August 2023–July 2024 directly in response to the dates question. Logo discovery found Bahria's official asset and Rovactis's public company profile/website; employment details will use the user's statement, not inferred company marketing claims.
+- 2026-12-11: Update started from a79e04f; the only pre-existing local change is .gitignore. The current opening has three credential cards, and no Rovactis entry or Bahria logo.
 - 2026-12-08: Publication complete. GitHub confirms main contains implementation a4bf487640bd6f53e3c4ff1ba7ab36b5e9053ac1. Pages run 48087705327 completed successfully: https://github.com/abdul-basit-ai/abdul-basit-ai.github.io/actions/runs/48087705327. Live Chromium verification at https://abdul-basit-ai.github.io/ returned HTTP 200, six featured cases in the requested order, the simpler introduction, three loaded credential logos, the Hackathons & experiments heading, no large landscape, and no page errors. This verification record is a documentation-only follow-up; the verified site source is unchanged.
 - 2026-12-08: Implementation a4bf487640bd6f53e3c4ff1ba7ab36b5e9053ac1 committed and pushed successfully to origin/main. All 18 reviewed site/documentation/asset files are included; .gitignore is the only remaining local modification. Local and remote tracking main match. GitHub Pages rollout verification is in progress.
 - 2026-12-08: Publication authorized. Local main and the reviewed change list were inspected; only the known site/documentation files and imported public assets will be staged. Fetching the current remote before committing; the user's .gitignore remains excluded.

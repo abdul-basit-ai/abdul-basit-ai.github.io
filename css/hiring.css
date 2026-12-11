@@ -13,12 +13,13 @@
 .hero-copy .hero-description { max-width:600px; font-size:18px; margin:0 0 20px; }
 .hero-credentials {
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(6,minmax(0,1fr));
   gap:15px;
   margin:0 0 24px;
   max-width:600px;
 }
-.hero-credentials a { display:flex; align-items:flex-start; gap:8px; border:0; padding:0; min-width:0; }
+.hero-credentials a { display:flex; align-items:flex-start; gap:8px; border:0; padding:0; min-width:0; grid-column:span 2; }
+.hero-credentials a:nth-child(n+4) { grid-column:span 3; }
 .hero-credentials .credential-logo { width:28px; height:28px; object-fit:contain; flex:none; margin-top:2px; }
 .hero-credentials .credential-logo-wide { width:40px; }
 .hero-credentials .credential-copy { display:block; min-width:0; margin:0; }
@@ -83,6 +84,13 @@
 .experience-date { font-size:12px; }
 .education-card .education-year { font-size:12px; }
 .education-card h4 { font-size:22px; }
+.education-brand { display:flex; align-items:center; gap:12px; margin:14px 0 10px; }
+.education-brand img { width:42px; height:42px; object-fit:contain; flex:none; }
+.education-brand h4 { margin:0; }
+.experience-static { display:flex; align-items:center; gap:14px; padding:18px; }
+.experience-static .experience-summary { flex:1; min-width:0; }
+.experience-static .company-logo { object-fit:contain; background:#fff; padding:3px; border-color:var(--line); }
+.experience-static .experience-date { margin-left:auto; }
 .experience-body { padding-left:24px; }
 .experience-body .tags { margin-bottom:16px; }
 .experience-item summary { padding:18px; }
@@ -133,10 +141,15 @@
   .hero-heading .hero-identity h1 { font-size:24px; }
   .hero .hero-layout { gap:30px; }
   .hero-copy .hero-description { font-size:16px; }
-  .hero-credentials { gap:10px; }
+  .hero-credentials { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 10px; }
+  .hero-credentials a,.hero-credentials a:nth-child(n+4) { grid-column:auto; }
+  .hero-credentials a:last-child { grid-column:1/-1; }
   .hero-credentials strong { font-size:12px; }
   .hero-credentials span { font-size:11px; }
   .hero-credentials a { padding:0; gap:7px; }
+  .experience-static { flex-wrap:wrap; }
+  .experience-static .experience-summary { flex-basis:calc(100% - 74px); }
+  .experience-static .experience-date { margin-left:60px; padding-left:0; }
   .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
 @media(max-width:760px) {
@@ -205,6 +218,8 @@
   .pip-dock .pip-panel { bottom:58px; }
   .experience-item summary { padding:16px; }
   .experience-item .experience-date { padding-left:48px; }
+  .experience-static { padding:16px; }
+  .experience-static .experience-date { margin-left:52px; padding-left:0; }
   .dialog-body { padding:28px 20px; }
   .case-heading { padding-right:15px; }
   .case-heading .eyebrow { padding-right:28px; font-size:11px; }
