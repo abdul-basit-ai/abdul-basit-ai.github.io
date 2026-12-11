@@ -46,7 +46,7 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 - [x] Update the five opening credentials, Orange wording, and Rovactis experience in English/French.
 - [x] Add appropriate verified logos and verify the expanded desktop/mobile layout and links.
-- [ ] Publish the 11 December update to main and verify the live page.
+- [x] Publish the 11 December update to main and verify the live page.
 - [x] Commit and push the completed hiring refresh and refinements to main.
 - [x] Verify the remote revision and GitHub Pages rollout, then record the publication result.
 - [x] Complete the simpler introduction, AI-security featured swap, hackathon heading, and institution logos/durations.
@@ -98,6 +98,8 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## State
 
+- 2026-12-11: Publication complete. Pages run 48850418152 succeeded: https://github.com/abdul-basit-ai/abdul-basit-ai.github.io/actions/runs/48850418152. Live Chromium verification returned HTTP 200 and confirmed the requested five-item order, Internship wording, full-time Rovactis AI Engineer role dated August 2023–July 2024, five loaded logos including the correct Bahria emblem, French translations, 11 December footer date, no mobile overflow, and no page errors. This verification record is a documentation-only follow-up; the verified site source is unchanged.
+- 2026-12-11: Implementation 9f7e0a986f3364cfe47c5a593888da34197f3300 committed and pushed successfully to main. Remote tracking and local main match; .gitignore is the only pre-existing local modification. GitHub Pages rollout verification is in progress.
 - 2026-12-11: Local verification passed fourteen width/language combinations at 360, 390, 521, 768, 1024, 1101, and 1440 px. Five credential links, logo loading, Orange wording, Rovactis full-time status and exact dates, experience order, footer date, existing project dialog, and IBISC accordion were checked. No clipping, horizontal overflow, page errors, or HTTP failures were observed. Desktop and French mobile screenshots were visually inspected; static asset, duplicate-ID, no-comment, and whitespace checks passed. Only index.html, css/hiring.css, README.md, worklog.md, and the two public logos are being prepared for publication; .gitignore remains excluded.
 - 2026-12-11: Recovery check confirmed the interruption saved only worklog changes and an initial Bahria asset. Implementation is now in place: five ordered credentials, plain Internship/Stage wording, a full-time Rovactis AI Engineer entry dated August 2023–July 2024, and Bahria engineering with its official header emblem. Rovactis uses its official website logo. An unrelated Bahria placeholder was rejected during visual inspection and replaced with the actual emblem before publication. Responsive verification is in progress.
 - 2026-12-11: The linked CVs contain the existing Orange/IBISC/Bahria experience but no Rovactis entry. The user supplied August 2023–July 2024 directly in response to the dates question. Logo discovery found Bahria's official asset and Rovactis's public company profile/website; employment details will use the user's statement, not inferred company marketing claims.
