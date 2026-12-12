@@ -14,6 +14,8 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Current instructions
 
+- 2026-12-12: Add existing institution logos throughout Research & engineering; replace Orange Innovation with Orange and DATA-AI Team consistently in the opening and experience. The user approved pushing this verified update to main.
+
 - Latest user correction: move the former Bahria research-assistant duties and related edge AI/robotics project attribution to Rovactis Technologies. Remove that assistant experience; retain Bahria engineering education, original team credits, and source provenance. The user explicitly authorized pushing this completed update to main after validation.
 
 - Show Rovactis as AI Engineer · Full-time · 1 year, with French 1 an, in the opening and experience entry. The user subsequently authorized pushing the completed duration and attribution corrections to main.
@@ -49,9 +51,11 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## Unfinished work
 
+- [x] Verify the missing-logo and Orange team-label update locally.
+
 - [x] Move existing edge AI/robotics duties and project attribution to Rovactis; retain Bahria education.
 - [x] Verify bilingual responsive content, role duration, accordion, logos, project dialog and education preservation.
-- [ ] Push the validated correction to main (explicitly authorized; commit prepared for publication).
+- [x] Push the validated correction to main: f77784b (remote push succeeded).
 
 - [x] Update the five opening credentials, Orange wording, and Rovactis experience in English/French.
 - [x] Add appropriate verified logos and verify the expanded desktop/mobile layout and links.
@@ -80,6 +84,8 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 - [x] Publish and verify the centered main README opening.
 
 ## Decisions
+
+- 2026-12-12: Reuse the official local Orange, IBISC and Paris-Saclay assets in experience/education; retain Rovactis and Bahria logos. Aquagen retains its symbol because no verified logo is available locally. No new employer identity is inferred.
 
 - 2026-12-11: User corrected the former Bahria assistant attribution to Rovactis Technologies. Existing duties now sit within the one-year AI Engineer role (August 2023?July 2024); related story names Rovactis. Academic education, report provenance and team credits remain intact. Latest explicit push authorization supersedes the pending local-only status for these corrections.
 
@@ -111,7 +117,9 @@ Current update (2026-12-11): change the Orange credential to Internship, add the
 
 ## State
 
-- Current correction validated locally across seven widths (360 to 1440 pixels) in English/French: Rovactis is expandable with existing CNN, Raspberry Pi and robotics duties; duplicate Bahria assistant removed. Both story languages name Rovactis; Bahria education and original team/source credits remain. Accordion, duration, dates, assets, dialog and overflow checks passed without page/HTTP errors. French mobile screenshot inspected. Authorized publication is the next operation; pre-existing .gitignore changes remain excluded.
+- 2026-12-12: Added Orange/IBISC experience logos and Paris-Saclay education logo; all five available institution logos now appear in Research & engineering. Orange reads Orange ? DATA-AI Team in the opening and experience. Verified six English/French combinations at 1440, 390 and 360 pixels, image decoding and no body overflow; inspected French mobile screenshot. User approved publication after local preview; the verified update is ready to push to main.
+
+- Current correction validated locally across seven widths (360 to 1440 pixels) in English/French: Rovactis is expandable with existing CNN, Raspberry Pi and robotics duties; duplicate Bahria assistant removed. Both story languages name Rovactis; Bahria education and original team/source credits remain. Accordion, duration, dates, assets, dialog and overflow checks passed without page/HTTP errors. French mobile screenshot inspected. Published to origin/main in f77784b; push succeeded. Pre-existing .gitignore changes remain excluded. This final publication status update is local.
 
 - 2026-12-11: Added the user-requested one-year Rovactis duration in English and French in both locations, preserving August 2023–July 2024 dates. Desktop/mobile checks at 1440, 390, and 360 px passed in both languages. Preview is running at http://127.0.0.1:8765/. No commit or push was performed; awaiting explicit publication approval per the preview-first instruction.
 - 2026-12-11: Approved caption update committed as 46564f61e0b7cfaad13e4efe521350da03537a6f and pushed successfully to origin/main. The user's .gitignore changes were excluded. This final status note remains local; no additional documentation-only push is authorized under the preview-first instruction. Public deployment completion has not been checked for this revision.

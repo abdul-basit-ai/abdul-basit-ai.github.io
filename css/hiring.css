@@ -87,7 +87,7 @@
 .education-brand { display:flex; align-items:center; gap:12px; margin:14px 0 10px; }
 .education-brand img { width:42px; height:42px; object-fit:contain; flex:none; }
 .education-brand h4 { margin:0; }
-.chapter-company .company-logo { object-fit:contain; background:#fff; padding:3px; border-color:var(--line); }
+.experience-item .company-logo { object-fit:contain; background:#fff; padding:3px; border-color:var(--line); }
 .experience-body { padding-left:24px; }
 .experience-body .tags { margin-bottom:16px; }
 .experience-item summary { padding:18px; }
